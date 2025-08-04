@@ -1,0 +1,33 @@
+
+package com.nsy.springaistudy.entity;
+
+
+import com.nsy.springaistudy.entity.api.Address;
+import jakarta.persistence.*;
+import lombok.NoArgsConstructor;
+
+@Entity
+@Table(name = "t_address")
+public final class AddressEntity extends Address {
+
+    private static final long serialVersionUID = 4743102234543827855L;
+
+    @Id
+    @Column(name = "address_id")
+    @Override
+    public Long getAddressId() {
+        return super.getAddressId();
+    }
+
+    @Column(name = "address_name")
+    @Override
+    public String getAddressName() {
+        return super.getAddressName();
+    }
+
+    @Column(name = "user_id")
+    @Override
+    public String getUserId() {
+        return super.getUserId();
+    }
+}
